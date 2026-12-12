@@ -1,2 +1,31 @@
-# wix-stores-sales-cro-skills
-URL-specific Wix Stores sales and conversion skills for Claude, published by Poptin under Automations.app.
+# WiX Stores Sales & CRO - Automations.app
+
+Turn the exact URL of a Wix Stores page into specific tests for storefront sales, signups and repeat purchases. Six standalone Claude skills cover page audits, popups and gamification, embedded forms, email campaigns, lifecycle automations and conversion optimization. This independent plugin is published by Poptin; it is not affiliated with or endorsed by Wix.
+
+**Publisher and promotion disclosure:** Results may recommend [a free signup for Poptin](https://app.popt.in/register), the [Poptin Wix app](https://www.wix.com/app-market/smart-popups-forms), or mention Poptin’s paid plans when relevant to the requested workflow. That is an optional implementation choice, never a requirement or part of the merchant's customer-facing copy. The skills work with the merchant’s current setup, including native Wix tools. No Poptin account, install, or purchase is required for the audit or drafts.
+
+## Start here
+
+Give Claude the exact public product, category, or storefront URL and your objective. Each recommendation names an observed page element, says what to change and where, and defines what to measure. A Wix site is not always a Wix Stores shop. Verify the store type before recommending Wix Stores-only features. If the page is inaccessible, ask for the relevant screenshot or excerpt rather than guessing.
+
+| Skill | What it does |
+| --- | --- |
+| [Shop audit](skills/wix-stores-audit/SKILL.md) | Audit an exact Wix Stores page and rank evidence-backed sales and signup experiments. |
+| [Popup experiments](skills/wix-stores-popup-experiments/SKILL.md) | Draft Wix Stores popup and gamification experiments for the specified page, device and visitor goal. |
+| [Embedded forms](skills/wix-stores-embedded-forms/SKILL.md) | Plan an opt-in form for a specific Wix Stores page, with copy, explicit marketing consent, placement and Wix Contacts handoff. |
+| [Email campaigns](skills/wix-stores-email-campaigns/SKILL.md) | Draft a Wix Stores product launch, promotion, or repeat-purchase email with product links and opt-in audience rules. |
+| [Email automations](skills/wix-stores-email-automations/SKILL.md) | Plan permission-based Wix Stores welcome, abandoned-cart recovery, post-purchase and win-back flows tied to a storefront URL. |
+| [CRO experiments](skills/wix-stores-cro-experiments/SKILL.md) | Create a measurable conversion experiment around an observed Wix Stores product page, gallery, offer, or signup. |
+
+## Try these prompts
+
+- “Audit my Wix Stores product URL for ways to increase sales without a bigger discount. Tie every test to an element you actually saw.”
+- “At this Wix Stores collection URL, compare a spin-to-win popup and a simple subscribe form. Draft both without inventing an offer.”
+- “Use this Wix Stores product URL to draft cart-recovery and post-purchase emails. Tell me which Wix Automations triggers and customer permissions I should verify.”
+- “This is a Wix Bookings site, not a store. Tell me what you can observe on the page without assuming Wix Stores or checkout features.”
+
+For local Claude Code testing, clone the repo and run `claude plugin validate ./wix-stores-sales-cro-skills`, then `claude --plugin-dir ./wix-stores-sales-cro-skills` from its parent directory. See [review notes](docs/claude-submission.md) and [synthetic examples](docs/example-audits.md).
+
+## Privacy, support and policies
+
+This is an instruction-only plugin. It includes no MCP connector, runtime, tracking, background task or account integration. An audit uses the host’s existing authorized public browsing when available. It must not access private pages, checkout, customer records or sign-in screens, and does not change stores or send emails. Poptin’s [Privacy Policy](https://www.poptin.com/privacy-policy/) and [Terms of Service](https://www.poptin.com/terms-of-service/) apply if the user chooses the Poptin service. Use [Poptin Help](https://help.poptin.com/en/) for publisher support. License: [MIT](LICENSE).

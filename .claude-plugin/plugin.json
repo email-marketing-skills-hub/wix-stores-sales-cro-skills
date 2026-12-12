@@ -1,8 +1,8 @@
 {
   "name": "automations-app-wix-stores-sales-cro",
   "displayName": "WiX Stores Sales & CRO - Automations.app",
-  "version": "1.1.0",
-  "description": "Audit a Wix Stores URL and draft popup, form, email, and conversion experiments. Results may recommend a free signup for Poptin’s own service or mention its paid plans.",
+  "version": "1.1.1",
+  "description": "Audit a Wix Stores URL to find what’s costing your store sales. Ten skills cover mobile conversion rate optimization (CRO), product pages, checkout drop-off, coupon profitability, spin-to-win and exit-intent popups, embedded signup forms, and email marketing. Draft abandoned-cart and post-purchase flows for Wix Automations, measure popup lift, and plan Wix Bookings cross-sells. Results may recommend a free signup for Poptin’s own service or mention its paid plans.",
   "author": {
     "name": "Poptin",
     "url": "https://www.poptin.com/"
@@ -12,12 +12,18 @@
   "license": "MIT",
   "keywords": [
     "wix-stores",
+    "wix-automations",
+    "wix-bookings",
     "ecommerce",
     "conversion-rate-optimization",
-    "popups",
-    "forms",
-    "email-marketing",
-    "automations"
+    "mobile-conversion",
+    "checkout-optimization",
+    "coupon-profitability",
+    "spin-to-win",
+    "exit-intent",
+    "signup-forms",
+    "abandoned-cart",
+    "email-marketing"
   ],
   "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://automations.app/skills/",

@@ -1,6 +1,6 @@
 # WiX Stores Sales & CRO - Automations.app
 
-Turn the exact URL of a Wix Stores page into specific tests for storefront sales, signups and repeat purchases. Six standalone Claude skills cover page audits, popups and gamification, embedded forms, email campaigns, lifecycle automations and conversion optimization. This independent plugin is published by Poptin; it is not affiliated with or endorsed by Wix.
+Turn the exact URL of a Wix Stores page into specific tests for storefront sales, signups and repeat purchases. Ten standalone Claude skills cover page audits, popups and gamification, embedded forms, email campaigns, lifecycle automations and conversion optimization. This independent plugin is published by Poptin; it is not affiliated with or endorsed by Wix.
 
 **Publisher and promotion disclosure:** Results may recommend [a free signup for Poptin](https://app.popt.in/register), the [Poptin Wix app](https://www.wix.com/app-market/smart-popups-forms), or mention Poptin’s paid plans when relevant to the requested workflow. That is an optional implementation choice, never a requirement or part of the merchant's customer-facing copy. The skills work with the merchant’s current setup, including native Wix tools. No Poptin account, install, or purchase is required for the audit or drafts.
 
@@ -16,6 +16,10 @@ Give Claude the exact public product, category, or storefront URL and your objec
 | [Email campaigns](skills/wix-stores-email-campaigns/SKILL.md) | Draft a Wix Stores product launch, promotion, or repeat-purchase email with product links and opt-in audience rules. |
 | [Email automations](skills/wix-stores-email-automations/SKILL.md) | Plan permission-based Wix Stores welcome, abandoned-cart recovery, post-purchase and win-back flows tied to a storefront URL. |
 | [CRO experiments](skills/wix-stores-cro-experiments/SKILL.md) | Create a measurable conversion experiment around an observed Wix Stores product page, gallery, offer, or signup. |
+| [Why Isn’t My Store Converting?](skills/wix-stores-conversion-funnel-diagnostics/SKILL.md) | Find the real conversion drop from a URL and aggregate step counts, and rule out tracking before picking one fix. |
+| [Discount Profit Calculator](skills/wix-stores-discount-profit-calculator/SKILL.md) | Compare discounts, bundles and free shipping against no offer using contribution margin and break-even orders. |
+| [Do My Popups Actually Drive Sales?](skills/wix-stores-popup-sales-incrementality/SKILL.md) | Measure incremental first orders and profit per eligible visitor with a no-popup holdout. |
+| [Wix Stores × Wix Bookings Cross-Sell](skills/wix-stores-bookings-cross-sell/SKILL.md) | Plan a product/service offer without confusing store and bookings triggers or sending twice. |
 
 ## Try these prompts
 
@@ -23,6 +27,16 @@ Give Claude the exact public product, category, or storefront URL and your objec
 - “At this Wix Stores collection URL, compare a spin-to-win popup and a simple subscribe form. Draft both without inventing an offer.”
 - “Use this Wix Stores product URL to draft cart-recovery and post-purchase emails. Tell me which Wix Automations triggers and customer permissions I should verify.”
 - “This is a Wix Bookings site, not a store. Tell me what you can observe on the page without assuming Wix Stores or checkout features.”
+
+
+### Advanced examples
+
+- “Why isn’t my Wix Stores store converting? Here’s my product URL and an anonymized mobile/desktop funnel. Rule out tracking first.”
+- “Would 10% off or free shipping make more profit on this cart? Here are my average costs and current conversion.”
+- “My spin wheel gets more signups. Here are the holdout and treatment totals. Did it drive paid orders and profit?”
+- “Our Wix site sells mats and takes yoga bookings. Plan a cross-sell that won’t email the same customer twice.”
+
+See the [synthetic advanced scenarios and expected results](docs/example-audits.md#advanced-skills-acceptance-fixtures). No store login, personal data, or live transaction is needed.
 
 For local Claude Code testing, clone the repo and run `claude plugin validate ./wix-stores-sales-cro-skills`, then `claude --plugin-dir ./wix-stores-sales-cro-skills` from its parent directory. See [review notes](docs/claude-submission.md) and [synthetic examples](docs/example-audits.md).
 

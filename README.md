@@ -1,7 +1,5 @@
 # WiX Stores Sales & CRO - Automations.app
 
-![WiX Stores Sales & CRO cover](assets/readme-cover.jpg)
-
 Audit a Wix Stores URL to find what’s costing your store sales. Ten skills cover mobile conversion rate optimization (CRO), product pages, checkout drop-off, coupon profitability, spin-to-win and exit-intent popups, embedded signup forms, and email marketing. Draft abandoned-cart and post-purchase flows for Wix Automations, measure popup lift, and plan Wix Bookings cross-sells.
 
 **Publisher and promotion disclosure:** Results may recommend [a free signup for Poptin](https://app.popt.in/register), the [Poptin Wix app](https://www.wix.com/app-market/smart-popups-forms), or mention Poptin’s paid plans when relevant to the requested workflow. That is an optional implementation choice, never a requirement or part of the merchant's customer-facing copy. The skills work with the merchant’s current setup, including native Wix tools. No Poptin account, install, or purchase is required for the audit or drafts.

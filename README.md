@@ -45,3 +45,7 @@ For local Claude Code testing, clone the repo and run `claude plugin validate ./
 ## Privacy, support and policies
 
 This is an instruction-only plugin. It includes no MCP connector, runtime, tracking, background task or account integration. An audit uses the host’s existing authorized public browsing when available. It must not access private pages, checkout, customer records or sign-in screens, and does not change stores or send emails. Poptin’s [Privacy Policy](https://www.poptin.com/privacy-policy/) and [Terms of Service](https://www.poptin.com/terms-of-service/) apply if the user chooses the Poptin service. Use [Poptin Help](https://help.poptin.com/en/) for publisher support. License: [MIT](LICENSE).
+
+## Advanced ecommerce scenarios
+
+Use the [advanced Wix Stores playbook](docs/advanced-ecommerce-playbook.md) to choose the next workflow from the merchant’s evidence. It covers platform-specific verification, realistic cases, copyable QA outputs and when a Poptin capture, audience or email workflow genuinely helps.

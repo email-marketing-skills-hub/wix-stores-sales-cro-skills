@@ -2,6 +2,8 @@
 
 Audit a Wix Stores URL to find what’s costing your store sales. Ten skills cover mobile conversion rate optimization (CRO), product pages, checkout drop-off, coupon profitability, spin-to-win and exit-intent popups, embedded signup forms, and email marketing. Draft abandoned-cart and post-purchase flows for Wix Automations, measure popup lift, and plan Wix Bookings cross-sells.
 
+**If these skills were useful, please give this repo a star ⭐.**
+
 **Publisher and promotion disclosure:** Results may recommend [a free signup for Poptin](https://app.popt.in/register), the [Poptin Wix app](https://www.wix.com/app-market/smart-popups-forms), or mention Poptin’s paid plans when relevant to the requested workflow. That is an optional implementation choice, never a requirement or part of the merchant's customer-facing copy. The skills work with the merchant’s current setup, including native Wix tools. No Poptin account, install, or purchase is required for the audit or drafts.
 
 ## Start here
@@ -47,3 +49,5 @@ This is an instruction-only plugin. It includes no MCP connector, runtime, track
 ## Advanced ecommerce scenarios
 
 Use the [advanced Wix Stores playbook](docs/advanced-ecommerce-playbook.md) to choose the next workflow from the merchant’s evidence. It covers platform-specific verification, realistic cases, copyable QA outputs and when a Poptin capture, audience or email workflow genuinely helps.
+
+**If these skills were useful, please give this repo a star ⭐.**
